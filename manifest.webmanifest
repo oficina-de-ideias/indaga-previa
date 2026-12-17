@@ -1,0 +1,33 @@
+{
+  "id": "/indaga-previa/",
+  "name": "Indaga prévia",
+  "short_name": "Indaga prévia",
+  "description": "Laboratório de experimentos mentais no navegador: paradoxos clássicos que você mexe, com desafios.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F4FA",
+  "theme_color": "#3F3A8C",
+  "icons": [
+    {
+      "src": "icones/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icones/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icones/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
